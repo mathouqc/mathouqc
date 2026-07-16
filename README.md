@@ -33,7 +33,7 @@
 ---
 
 ### 🌐 Site web – ULIX (Moto électrique)
-🔗 https://mathouqc.github.io/ulix-website/ \
+🔗 https://ulixmoto.ca/ \
 📦 https://github.com/mathouqc/ulix-website
 
 - Création du site web du groupe étudiant de moto électrique ULIX
