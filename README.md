@@ -13,7 +13,7 @@
 - Interface web avec **Vue.js**, backend en **Node.js**
 - Déploiement d’une démo avec **Docker**
 - Gestion du code et collaboration via **Git**
-- Coordination technique d’une équipe
+- Coordination technique d’une **équipe de 8 personnes**
 
 ---
 
@@ -28,7 +28,7 @@
 
 - Application web pour visualiser et analyser la surface de Mars
 - Utilisation de **Leaflet** pour la cartographie
-- Projet nommé parmi les **3 meilleurs** à l’événement local
+- Finaliste parmi les **3 meilleurs projets** de l’événement local
 
 ---
 
@@ -50,17 +50,15 @@
 - Développement avec **Angular** et **TypeScript**
 - Organisation du contenu et amélioration de l’expérience utilisateur
 
----
-
 ## Compétences en résumé
 
 ### Langages
-- **Python** (avancé)
-- **JavaScript / TypeScript** (avancé)
-- **HTML / CSS** (avancé)
-- **Java** (intermédiaire)
-- **C++** (intermédiaire)
-- **C** (débutant)
+- **Python**
+- **JavaScript / TypeScript**
+- **HTML / CSS**
+- **Java**
+- **C++**
+- **C**
 
 ### Frameworks & outils
 - **Vue.js**, **Angular**, **Astro**
