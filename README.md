@@ -13,7 +13,7 @@
 - Interface web avec **Vue.js**, backend en **Node.js**
 - Déploiement d’une démo avec **Docker**
 - Gestion du code et collaboration via **Git**
-- Coordination technique d’une **équipe de 8 personnes**
+- Coordination technique d’une équipe
 
 ---
 
